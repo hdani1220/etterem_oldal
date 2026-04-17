@@ -1,4 +1,4 @@
-# Webshop
+# Étterem weboldal
 
 ## Development
     - Visual Studio Code
